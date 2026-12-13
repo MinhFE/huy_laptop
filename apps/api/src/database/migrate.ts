@@ -110,6 +110,31 @@ export async function migrate(client: PoolClient) {
     CREATE TABLE advisor_ai_daily(day date PRIMARY KEY,calls integer NOT NULL CHECK(calls>=0));
     INSERT INTO schema_migrations(version) VALUES(7);`);
     }
+    const approvalLabels = await client.query(
+      "SELECT version FROM schema_migrations WHERE version=8",
+    );
+    if (!approvalLabels.rowCount) {
+      // Only the known external R3 approvals are affected. Keep actor_id null
+      // and leave historical ranking snapshots and their checksums unchanged.
+      await client.query(
+        `UPDATE product_source_reviews
+         SET actor_name=replace(actor_name, ' qua Codex', ''),
+             note=replace(note, ' qua Codex', '')
+         WHERE actor_id IS NULL AND actor_name=$1 AND note LIKE $2`,
+        [
+          "Người phụ trách dự án — phê duyệt R3 qua Codex",
+          "Người phụ trách đã trả lời%qua Codex;%",
+        ],
+      );
+      await client.query(
+        `UPDATE ranking_parameters
+         SET document=jsonb_set(document, '{acceptance,basis}',
+           to_jsonb(replace(document#>>'{acceptance,basis}', ' qua Codex', '')))
+         WHERE singleton=true AND document#>>'{acceptance,basis}' LIKE $1`,
+        ["Người phụ trách phê duyệt qua Codex:%"],
+      );
+      await client.query("INSERT INTO schema_migrations(version) VALUES(8)");
+    }
     await client.query("COMMIT");
   } catch (error) {
     await client.query("ROLLBACK");
