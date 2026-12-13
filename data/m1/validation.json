@@ -1,0 +1,64 @@
+{
+  "dataset_version": "m1-demo-2026-11-03-v1",
+  "checked_at_utc": "2026-11-03T14:18:12.991654+00:00",
+  "status": "structural_checks_passed",
+  "products": 30,
+  "unique_configurations": 30,
+  "sources": 31,
+  "fixtures": 10,
+  "brands": {
+    "ASUS": 20,
+    "Lenovo": 6,
+    "Acer": 3,
+    "Razer": 1
+  },
+  "cpu_versions": {
+    "6.2.2": 29,
+    "6.3.2": 1
+  },
+  "budget_filter_candidates_only": {
+    "15000000": [
+      "M1L005",
+      "M1L022",
+      "M1L024"
+    ],
+    "20000000": [
+      "M1L001",
+      "M1L004",
+      "M1L005",
+      "M1L008",
+      "M1L010",
+      "M1L022",
+      "M1L024"
+    ],
+    "25000000": [
+      "M1L001",
+      "M1L004",
+      "M1L005",
+      "M1L006",
+      "M1L008",
+      "M1L009",
+      "M1L010",
+      "M1L011",
+      "M1L021",
+      "M1L022",
+      "M1L023",
+      "M1L024",
+      "M1L027"
+    ]
+  },
+  "sha256": {
+    "laptops.json": "614baf9ee212b489f009585594a733e4d24a5ae27e0682fb448e5999c9dccbb6",
+    "fixtures.json": "be1cf611c49ca9c0c3d14d4b7fdc0f5473f245b9136d7cc1c96a6b0e0bfb5142",
+    "assets/laptop-placeholder.png": "7109b7d7853702b6f27b4ba424e3552ea9bd8538f6af0207a40ae39b35314c22"
+  },
+  "scope": "Local structure, references, numeric values, labels, fixture integrity and budget coverage. Source URLs syntactically checked; not re-fetched by this script.",
+  "application_tests_run": false,
+  "m1_data_acceptance": "pending",
+  "unresolved": [
+    "Time Spy version/build and actual render settings",
+    "Per-product source conflicts or minimum weights",
+    "Actual product images",
+    "Three need-group reference parameters and ranking tests"
+  ]
+}

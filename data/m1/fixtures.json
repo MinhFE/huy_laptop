@@ -1,0 +1,140 @@
+{
+  "dataset_version": "m1-demo-2026-11-03-v1",
+  "purpose": "Isolated test overlays; never import into the base catalog or a database with real demo orders",
+  "results_status": "expected_behaviour_only_not_application_test_results",
+  "cases": [
+    {
+      "id": "DATA-F01",
+      "name_vi": "Sản phẩm hết hàng",
+      "sku": "M1L001",
+      "overrides": {
+        "commercial.stock_quantity": 0
+      },
+      "expected": {
+        "public_visible": true,
+        "rank_candidate": false,
+        "purchase_allowed": false
+      }
+    },
+    {
+      "id": "DATA-F02",
+      "name_vi": "Hai khách mua chiếc cuối",
+      "sku": "M1L001",
+      "overrides": {
+        "commercial.stock_quantity": 1
+      },
+      "actions": "Two distinct authenticated customers concurrently purchase one unit each",
+      "expected": {
+        "successful_orders": 1,
+        "final_stock": 0
+      }
+    },
+    {
+      "id": "DATA-F03",
+      "name_vi": "Sản phẩm ngừng bán",
+      "sku": "M1L001",
+      "overrides": {
+        "commercial.is_active": false
+      },
+      "expected": {
+        "public_visible": false,
+        "rank_candidate": false,
+        "purchase_allowed": false
+      }
+    },
+    {
+      "id": "DATA-F04",
+      "name_vi": "Thiếu benchmark GPU",
+      "sku": "M1L001",
+      "overrides": {
+        "benchmarks.gpu.score": null
+      },
+      "expected": {
+        "rank_candidate": false,
+        "reason": "missing_gpu_score; do not replace with zero"
+      }
+    },
+    {
+      "id": "DATA-F05",
+      "name_vi": "Giá đúng ngân sách",
+      "sku": "M1L001",
+      "overrides": {
+        "commercial.price_vnd": 20000000
+      },
+      "constraints": {
+        "budget_vnd": 20000000
+      },
+      "expected": {
+        "budget_filter_pass": true,
+        "q_price": 0
+      }
+    },
+    {
+      "id": "DATA-F06",
+      "name_vi": "Vượt ngân sách một đồng",
+      "sku": "M1L001",
+      "overrides": {
+        "commercial.price_vnd": 20000001
+      },
+      "constraints": {
+        "budget_vnd": 20000000
+      },
+      "expected": {
+        "budget_filter_pass": false
+      }
+    },
+    {
+      "id": "DATA-F07",
+      "name_vi": "Dưới và không quá cân nặng",
+      "sku": "M1L001",
+      "overrides": {},
+      "constraints": {
+        "weight_kg": 1.28
+      },
+      "expected": {
+        "lt_pass": false,
+        "lte_pass": true
+      }
+    },
+    {
+      "id": "DATA-F08",
+      "name_vi": "Giá đổi trong lúc xác nhận mua",
+      "sku": "M1L001",
+      "overrides": {},
+      "checkout_snapshot": {
+        "price_vnd": 19900000,
+        "quantity": 1
+      },
+      "before_confirmation_overrides": {
+        "commercial.price_vnd": 20400000
+      },
+      "expected": {
+        "order_created_before_reconfirmation": false,
+        "stock_change_before_reconfirmation": 0,
+        "needs_reconfirmation": true
+      }
+    },
+    {
+      "id": "DATA-F09",
+      "name_vi": "Tồn kho không hợp lệ",
+      "sku": "M1L001",
+      "overrides": {
+        "commercial.stock_quantity": -1
+      },
+      "expected": {
+        "import_valid": false
+      }
+    },
+    {
+      "id": "DATA-F10",
+      "name_vi": "Chưa đăng nhập thêm vào giỏ",
+      "sku": "M1L001",
+      "overrides": {},
+      "authenticated": false,
+      "expected": {
+        "add_to_cart_allowed": false,
+        "anonymous_cart_created": false
+      }
+    }
+  ]
+}

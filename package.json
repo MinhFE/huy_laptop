@@ -1,0 +1,26 @@
+{
+  "name": "laptop-store-m1",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "format": "prettier --write --ignore-unknown apps",
+    "format:check": "prettier --check --ignore-unknown apps",
+    "dev": "concurrently -k \"npm run dev -w apps/api\" \"npm run dev -w apps/web\"",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces && npm run test:data && npm run test:ops",
+    "db:migrate": "npm run db:migrate -w apps/api",
+    "db:seed": "npm run db:seed -w apps/api",
+    "test:data": "node --test scripts/test/ranking-inputs.test.mjs",
+    "test:ops": "node --test scripts/test/database-backup.test.mjs",
+    "test:backup:postgres": "node scripts/test/backup-postgres.mjs",
+    "check:ranking-inputs": "node scripts/check-ranking-inputs.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "playwright": "^1.64.1",
+    "prettier": "3.10.1"
+  }
+}

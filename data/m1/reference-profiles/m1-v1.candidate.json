@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "version": "m1-reference-candidate-2026-11-08-v1",
+  "status": "experimental_candidate",
+  "active": false,
+  "dataset_sha256": "614baf9ee212b489f009585594a733e4d24a5ae27e0682fb448e5999c9dccbb6",
+  "evidence_sha256": "8611442e73df6a713ab70a65c5d115ddf30728d49fef62dbf722510af41c963b",
+  "units": {
+    "cpu": "Geekbench_6_multi_core_points",
+    "gpu": "Time_Spy_graphics_points",
+    "ram": "GB_nominal",
+    "ssd": "GB_nominal_1TB_equals_1000GB",
+    "weight": "kg_excluding_charger",
+    "price": "VND_integer"
+  },
+  "weighting": {
+    "criteria": [
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "weight",
+      "price"
+    ],
+    "numerator": 1,
+    "denominator": 6
+  },
+  "semantics": "Targets saturate normalized benefits, not mandatory filters. Price is relative to the user budget; no fixed price target. Keep hardware/test conditions from each anchor. Every profile remains inactive until source evidence and calibration are accepted.",
+  "profiles": [
+    {
+      "group": "office_study",
+      "label_vi": "Văn phòng / học tập",
+      "anchor_sku": "M1L024",
+      "source_id": "REV024",
+      "source_url": "https://www.ultrabookreview.com/68545-lenovo-ideapad-slim-5-review/",
+      "targets": {
+        "cpu": 9747,
+        "gpu": 1565,
+        "ram": 16,
+        "ssd": 1000,
+        "weight": 1.8
+      },
+      "selection_basis": "A reviewed mainstream 16 GB laptop is the initial everyday-use normalization anchor; this is an engineering calibration choice, not an office-software minimum specification.",
+      "value_basis": "Published review values recorded in the pinned dataset, cross-referenced to this source. Exact GPU run metadata is still pending; this profile is not activated.",
+      "test_profile": "Best Performance",
+      "source_acceptance": "pending"
+    },
+    {
+      "group": "programming",
+      "label_vi": "Lập trình",
+      "anchor_sku": "M1L008",
+      "source_id": "REV008",
+      "source_url": "https://www.ultrabookreview.com/71706-asus-zenbook-14-2025-amd-review/",
+      "targets": {
+        "cpu": 13474,
+        "gpu": 2577,
+        "ram": 32,
+        "ssd": 1000,
+        "weight": 1.2
+      },
+      "selection_basis": "A reviewed 32 GB portable configuration is the initial development anchor. It is not a measured compile-time requirement or a guarantee for every development workload.",
+      "value_basis": "Published review values recorded in the pinned dataset, cross-referenced to this source. Exact GPU run metadata is still pending; this profile is not activated.",
+      "test_profile": "Performance",
+      "source_acceptance": "pending"
+    },
+    {
+      "group": "gaming",
+      "label_vi": "Gaming",
+      "anchor_sku": "M1L011",
+      "source_id": "REV011",
+      "source_url": "https://www.ultrabookreview.com/67798-asus-rog-zephyrus-g14-ga403-review/",
+      "targets": {
+        "cpu": 13115,
+        "gpu": 11710,
+        "ram": 32,
+        "ssd": 1000,
+        "weight": 1.5
+      },
+      "selection_basis": "A reviewed RTX 4070 Laptop configuration is the initial gaming anchor. Time Spy Graphics is a comparable synthetic criterion, not an FPS guarantee.",
+      "value_basis": "Published review values recorded in the pinned dataset, cross-referenced to this source. Exact GPU run metadata is still pending; this profile is not activated.",
+      "test_profile": "Turbo (factory preset)",
+      "source_acceptance": "pending"
+    }
+  ]
+}

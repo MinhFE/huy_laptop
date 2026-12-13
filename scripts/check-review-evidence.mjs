@@ -1,0 +1,39 @@
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+export async function runReviewEvidence({base,cookie,detail,edit,output}){
+ const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+ const results=[],errors=[];
+ try{
+  const context=await browser.newContext({viewport:{width:1280,height:960}});
+  await context.addCookies([{name:'huy_session',value:cookie.slice(cookie.indexOf('=')+1),url:base}]);
+  const page=await context.newPage();page.setDefaultTimeout(10000);page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(base+'/quan-tri/san-pham/ADMINTEST1/sua');
+  const review=page.getByRole('radio',{name:'Bài review có đối chiếu',exact:true});await review.waitFor();await review.check();
+  const section=page.locator('.source-review'),open=page.getByRole('button',{name:'Xác nhận đã kiểm tra nguồn',exact:true}),save=page.getByRole('button',{name:'Lưu thay đổi',exact:true});
+  const saveDraft=async()=>{await save.click();try{await page.getByRole('status').filter({hasText:'Đã lưu thay đổi'}).waitFor();}catch(e){console.error('Save diagnostics',await page.locator('input:invalid,textarea:invalid').evaluateAll(nodes=>nodes.map(n=>({name:n.name,message:n.validationMessage}))),await page.getByRole('alert').allTextContents());throw e;}};
+  await page.locator('[name=timeSpyTotal]').fill('8247');await page.locator('[name=timeSpyCpu]').fill('10000');
+  await page.locator('[name=evidenceLocator]').fill('Mục Performance, bảng Time Spy');await page.locator('[name=evidenceBasisUrl]').fill('https://example.test/ul-rules');await page.locator('[name=evidenceNote]').fill('Cùng máy và chế độ Performance; đối chiếu quy tắc UL. Time Spy standard 1.x và thiết lập chuẩn là suy luận, không có kết quả gốc.');
+  await page.locator('[name=evidenceBasisUrl]').fill('unfinished URL');await page.locator('[name=timeSpyTotal]').fill('0');
+  await page.getByRole('radio',{name:'Kết quả gốc',exact:true}).check();assert.equal(await page.locator('[name=timeSpyTotal]').count(),0);await saveDraft();assert.equal((await detail()).form.evidenceMethod,'direct_result');assert.equal((await detail()).form.timeSpyTotal,null);
+  await review.check();assert.equal(await page.locator('[name=timeSpyTotal]').inputValue(),'0');assert.equal(await page.locator('[name=evidenceBasisUrl]').inputValue(),'unfinished URL');
+  await page.locator('[name=timeSpyTotal]').fill('8247');await page.locator('[name=evidenceBasisUrl]').fill('https://example.test/ul-rules');
+  assert.equal(await open.isDisabled(),true);await saveDraft();assert.equal((await detail()).review.eligible,false);
+  await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:output+'/a02-pending.png',fullPage:true,animations:'disabled'});
+  assert.equal(await page.locator('[name=gpuVersion]').inputValue(),'');assert.equal(await page.locator('[name=gpuResolution]').inputValue(),'');
+  await section.getByRole('link',{name:'Đến thông tin cần bổ sung',exact:true}).click();assert.equal(await page.locator('[name=issue-confirm_tested_ssd_capacity]').evaluate(e=>e===document.activeElement),true);
+  await page.locator('[name=issue-confirm_tested_ssd_capacity]').fill('Đã đối chiếu máy được đo dùng SSD 1 TB; 512 GB thuộc cấu hình khác.');await page.getByLabel('URL bằng chứng',{exact:false}).fill('https://example.test/review#configuration');assert.equal(await open.isDisabled(),true);await saveDraft();assert.equal(await open.isEnabled(),true);
+  results.push('Method switching preserves hidden evidence; incomplete drafts save; per-issue evidence gates confirmation; observed facts remain blank');
+  await open.click();let modal=page.getByRole('dialog');assert.equal(await modal.getByRole('checkbox').count(),4);assert.equal(await modal.locator('input:checked').count(),0);assert.equal(await modal.getByRole('button',{name:'Xác nhận',exact:true}).isDisabled(),true);await page.screenshot({path:output+'/a08-confirm.png',animations:'disabled'});await page.keyboard.press('Escape');await modal.waitFor({state:'detached'});assert.equal(await open.evaluate(e=>e===document.activeElement),true);
+  const fillModal=async()=>{await open.click();modal=page.getByRole('dialog');for(const box of await modal.getByRole('checkbox').all())await box.check();assert.equal(await modal.getByRole('button',{name:'Xác nhận',exact:true}).isDisabled(),true);await modal.getByLabel('Ghi chú đối chiếu',{exact:false}).fill('Hồ sơ tổng hợp kiểm thử: đã đối chiếu đúng cấu hình, cùng lần đo, căn cứ từng vấn đề và giới hạn suy luận.');};
+  await fillModal();const verifyPath=base+'/api/admin/products/ADMINTEST1/source-review';await page.route(verifyPath,route=>route.abort());await modal.getByRole('button',{name:'Xác nhận',exact:true}).click();await modal.getByRole('alert').waitFor();assert.equal((await detail()).review.history.length,0);assert.ok((await modal.getByLabel('Ghi chú đối chiếu',{exact:false}).inputValue()).length);await page.unroute(verifyPath);
+  let writes=0;page.on('request',r=>{if(r.method()==='POST'&&r.url()===verifyPath)writes++;});await modal.getByRole('button',{name:'Xác nhận',exact:true}).evaluate(e=>{e.click();e.click();});await modal.waitFor({state:'detached'});assert.equal(writes,1);assert.equal((await detail()).dataStatus,'verified');
+  await section.locator('summary').click();await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:output+'/a09-history.png',fullPage:true,animations:'disabled'});await page.reload();await section.getByRole('button',{name:'Yêu cầu kiểm tra lại',exact:true}).waitFor();assert.equal((await detail()).review.history[0].evidence.issues[0].resolution.url,'https://example.test/review#configuration');
+  await page.locator('[name=price]').fill('16000000');await saveDraft();assert.equal((await detail()).dataStatus,'verified');
+  await section.getByRole('button',{name:'Yêu cầu kiểm tra lại',exact:true}).click();await open.waitFor();
+  await fillModal();await edit({stock:7});await modal.getByRole('button',{name:'Xác nhận',exact:true}).click();await modal.getByRole('alert').filter({hasText:'Sản phẩm đã thay đổi'}).waitFor();assert.equal((await detail()).review.history.length,2);await modal.getByRole('button',{name:'Tải lại dữ liệu',exact:true}).click();await modal.waitFor({state:'detached'});await page.waitForFunction(()=>document.querySelector('[name=stock]')?.value==='7');
+  await fillModal();await modal.getByRole('button',{name:'Xác nhận',exact:true}).click();await modal.waitFor({state:'detached'});await section.getByRole('button',{name:'Yêu cầu kiểm tra lại',exact:true}).waitFor();await page.locator('[name=evidenceLocator]').fill('Mục Performance, bảng đã đối chiếu lại');assert.equal(await section.getByRole('button',{name:'Yêu cầu kiểm tra lại',exact:true}).count(),0);await saveDraft();assert.equal((await detail()).review.history[0].action,'invalidate');
+  results.push('Four attestations and note, focus return, retry, duplicate clicks, history reload, commercial edit, reopen, stale conflict and evidence invalidation pass');
+  await page.setViewportSize({width:390,height:844});await section.scrollIntoViewIfNeeded();assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await page.screenshot({path:output+'/narrow-pending.png',animations:'disabled'});await fillModal();assert.equal(await modal.evaluate(e=>e.getBoundingClientRect().width<=innerWidth),true);await page.screenshot({path:output+'/narrow-modal.png',animations:'disabled'});await modal.getByRole('button',{name:'Xác nhận',exact:true}).scrollIntoViewIfNeeded();await page.screenshot({path:output+'/narrow-modal-footer.png',animations:'disabled'});await page.keyboard.press('Escape');assert.deepEqual(errors,[]);results.push('Desktop and 390px layout: no horizontal overflow, modal fits, no runtime errors');
+  return results;
+ }finally{await browser.close();}
+}

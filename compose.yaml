@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: laptop
+      POSTGRES_PASSWORD: laptop_local_only
+      POSTGRES_DB: laptop
+    ports:
+      - "127.0.0.1:54329:5432"
+    volumes:
+      - laptop_m1_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U laptop -d laptop"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+volumes:
+  laptop_m1_pg:

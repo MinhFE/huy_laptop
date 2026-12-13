@@ -1,0 +1,93 @@
+[
+  {
+    "brand": "ASUS", "model": "Zenbook 14 OLED UX3405MA", "cpu": "Intel Core Ultra 7 155H", "gpu": "Intel Arc (integrated)", "ram_gb": 32, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.28,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 12367, "gpu_timespy_graphics": 3355,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/66513-asus-zenbook-14-ux3405-review/", "source_title": "Asus Zenbook 14 OLED UX3405 review (UX3405MA, Intel Meteor Lake)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "BIOS 307, Intel drivers from ASUS in August 2024; native display 2.8K. Earlier BIOS scores excluded. Shared CPU/iGPU sustained package about 28W, not discrete GPU TGP.",
+    "evidence_notes": "Specs section: tested 32GB/1TB/1.28kg. Updated main benchmark block: GB6.2.2 multicore12367; TimeSpy graphics3355. Desktop screen resolution is not proof of benchmark render resolution."
+  },
+  {
+    "brand": "ASUS", "model": "Zenbook S16 OLED UM5606WA", "cpu": "AMD Ryzen AI 9 HX 370", "gpu": "AMD Radeon 890M", "ram_gb": 32, "ssd_gb": 2000,
+    "display_inches": 16, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.5,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 13389, "gpu_timespy_graphics": 3405,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/68996-asus-zenbook-s16-review/", "source_title": "Asus Zenbook S16 review (UM5606WA, Ryzen AI 9 HX 370)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "Updated BIOS316, February2025 main benchmark set; about28W sustained package, display2880x1800. Do not mix with Whisper results or initial firmware observations.",
+    "evidence_notes": "Reviewed specs list32GB/2TB/1.5kg; main benchmark block GB6.2.2 multicore13389 and TimeSpy graphics3405."
+  },
+  {
+    "brand": "ASUS", "model": "Zenbook S14 OLED UX5406SA", "cpu": "Intel Core Ultra 7 258V", "gpu": "Intel Arc 140V", "ram_gb": 32, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.2,
+    "weight_source_url": "https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-s-14-ux5406/techspec/", "weight_basis": "manufacturer_nominal",
+    "cpu_benchmark_version": "6.3.2", "cpu_multicore": 10887, "gpu_timespy_graphics": 4155,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/69717-asus-zenbook-s14-oled-review/", "source_title": "Asus Zenbook S14 OLED review (UX5406SA, Intel Lunar Lake)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "BIOS307 and Intel32.0.101.6972, July2025; Performance24W package; screen2.8K. Review lists inconsistent1.18kg/2.65lb; use ASUS nominal1.20kg, not a claimed measured sample weight.",
+    "evidence_notes": "Specs32GB/1TB; main benchmark GB6.3.2 multicore10887, TimeSpy graphics4155. ASUS UX5406SA techspec checked2026-11-03 for nominal weight."
+  },
+  {
+    "brand": "ASUS", "model": "Zenbook 14 OLED UM3406HA", "cpu": "AMD Ryzen 7 8840HS", "gpu": "AMD Radeon 780M", "ram_gb": 16, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.2,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 11485, "gpu_timespy_graphics": 2828,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/68296-asus-zenbook-14-oled-um3406ha/", "source_title": "Asus Zenbook 14 OLED UM3406HA review (AMD Ryzen 7 model)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "Retail non-touch review configuration; Performance about28W sustained package, native2.8K desktop. Power profile distinct from Standard and Whisper.",
+    "evidence_notes": "Reviewed configuration16GB/1TB; non-touch1.2kg. Main benchmark block6.2.2 multicore11485 and TimeSpy graphics2828."
+  },
+  {
+    "brand": "ASUS", "model": "Vivobook S14 OLED M5406UA", "cpu": "AMD Ryzen 9 8945HS", "gpu": "AMD Radeon 780M", "ram_gb": 16, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.26,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 12200, "gpu_timespy_graphics": 2864,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/68960-asus-vivobok-s14-review-amd/", "source_title": "Asus Vivobook S14 OLED M5406UA review (AMD Ryzen model)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "Retail sample, BIOS306 and MyAsus4.0.16.0, July2024. Performance45W package, native2.8K. Article conflicts on SSD manufacturer but agrees1TB; only capacity retained.",
+    "evidence_notes": "Specs16GB/1TB/1.26kg. Performance benchmark6.2.2 multicore12200 and TimeSpy graphics2864; Full Speed results excluded."
+  },
+  {
+    "brand": "ASUS", "model": "ExpertBook P5 P5405CSA", "cpu": "Intel Core Ultra 7 258V", "gpu": "Intel Arc 140V", "ram_gb": 32, "ssd_gb": 2000,
+    "display_inches": 14, "display_resolution": "2560x1600", "display_hz": 144, "weight_kg": 1.28,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 10879, "gpu_timespy_graphics": 4158,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/69789-asus-expertbook-p5-review/", "source_title": "Asus ExpertBook P5 review (P5405CSA, Intel Lunar Lake)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "Retail sample, BIOS308, MyAsus4.0.24.0, Intel32.0.101.5736, October2024. Performance25-30W package. Storage total2TB across two drives.",
+    "evidence_notes": "Specs and tested-config section identifyP5405CSA/32GB/2TB/1.28kg; introductory P5404 mention is inconsistent. Main benchmarks multicore10879 and graphics4158."
+  },
+  {
+    "brand": "ASUS", "model": "Zenbook Duo OLED UX8406CA", "cpu": "Intel Core Ultra 9 285H", "gpu": "Intel Arc 140T", "ram_gb": 32, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.65,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 15135, "gpu_timespy_graphics": 4191,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/70717-asus-zenbook-duo-review-2025/", "source_title": "Asus Zenbook Duo review (Intel Core Ultra 9 285H)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "BIOS302, MyAsus4.0.31.0, Intel32.0.101.6104, February2025. Performance35W sustained package. Two14-inch displays; weight includes keyboard folio, excludes charger.",
+    "evidence_notes": "Tested-config section32GB/1TB; tested screens2880x1800/120Hz. Main block multicore15135 and TimeSpy graphics4191."
+  },
+  {
+    "brand": "ASUS", "model": "Zenbook 14 OLED UM3406KA", "cpu": "AMD Ryzen AI 7 350", "gpu": "AMD Radeon 860M", "ram_gb": 32, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "1920x1200", "display_hz": 60, "weight_kg": 1.2,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 13474, "gpu_timespy_graphics": 2577,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/71706-asus-zenbook-14-2025-amd-review/", "source_title": "Asus Zenbook 14 UM3406KA review (AMD Ryzen AI 7 350)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "BIOS304, AMD Adrenalin25.8.1/driver32.0.21025.1024, August2025; Performance28W, desktop1920x1200. Review title/specs code UM3406KA; isolated body UM3405KA mention treated as source inconsistency.",
+    "evidence_notes": "Reviewed specs32GB/1TB/1.2kg and1920x1200/60Hz. Main block GB6.2.2 multicore13474 and TimeSpy graphics2577."
+  },
+  {
+    "brand": "ASUS", "model": "Zenbook 14 OLED UX3405CA", "cpu": "Intel Core Ultra 9 285H", "gpu": "Intel Arc 140T", "ram_gb": 32, "ssd_gb": 1000,
+    "display_inches": 14, "display_resolution": "2880x1800", "display_hz": 120, "weight_kg": 1.2,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 15433, "gpu_timespy_graphics": 4036,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/71699-asus-zenbook-14-2025-intel-review/", "source_title": "Asus Zenbook 14 UX3405CA longer-term review (Intel Core Ultra 200H)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "Retail unit; BIOS307, MyAsus4.0.42.0, Intel32.0.101.6989, August2025. Performance28-30W shared package. Tested non-touch2.8K panel, not the heavier touch variant.",
+    "evidence_notes": "Tested32GB/1TB. Benchmark block multicore15433 and TimeSpy Graphics4036. Retrieved via indexed primary-page excerpts; direct page fetch returned403."
+  },
+  {
+    "brand": "ASUS", "model": "Vivobook S14 OLED M5406KA", "cpu": "AMD Ryzen AI 7 350", "gpu": "AMD Radeon 860M", "ram_gb": 24, "ssd_gb": 512,
+    "display_inches": 14, "display_resolution": "1920x1200", "display_hz": 60, "weight_kg": 1.29,
+    "cpu_benchmark_version": "6.2.2", "cpu_multicore": 13491, "gpu_timespy_graphics": 2873,
+    "power_profile": "Performance", "gpu_tgp_w_if_reported": null,
+    "review_url": "https://www.ultrabookreview.com/72474-asus-vivobook-s14-krackan-review/", "source_title": "Asus Vivobook S14 review (M5406KA model, AMD Krackan Ryzen AI 7 350)",
+    "accessed_at": "2026-11-03", "test_conditions_note": "BIOS307, MyAsus4.0.42.0, AMD32.0.13062.2002, August2025. Performance35W package. Use512GB from tested-config and price sections despite1TB specs table; tested panel1920x1200/60 despite benchmark intro2.8K typo.",
+    "evidence_notes": "RAM24GB; weight1.29kg. Main benchmark6.2.2 multicore13491 and TimeSpy Graphics2873. Indexed primary-page excerpts; direct fetch403. Source conflicts retained, not silently presented as fully resolved."
+  }
+]

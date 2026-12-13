@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env
+.env.*
+*.env
+!.env.example
+*.log
+coverage/
+*.dump
+.runtime/
+
+# Local AI agent configuration and indexing
+.agents/
+.codex/
+.superpowers/
+.codegraph/
+**/AGENTS.md
+docs/superpowers/
+
+# Local build evidence and historical source snapshots
+docs/acceptance/results/
+docs/implementation-backups/
+docs/data-audit/
+docs/handoff/
+docs/ui-redesign/

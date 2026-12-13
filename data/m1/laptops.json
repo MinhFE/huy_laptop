@@ -1,0 +1,2589 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "m1-demo-2026-11-03-v1",
+  "as_of": "2026-11-03",
+  "purpose": "Vietnamese academic laptop-store demo; development data, not formal evaluation evidence",
+  "status": "development_candidate",
+  "product_count": 30,
+  "units": {
+    "price": "VND_integer",
+    "ram": "GB_nominal",
+    "ssd": "GB_nominal_1TB_equals_1000GB",
+    "weight": "kg_excluding_charger"
+  },
+  "policy": {
+    "benchmark_values": "Published review measurements; never estimated by component name",
+    "commercial_values": "Simulated prices and stock, not market quotes",
+    "images": "Generic project-created placeholder",
+    "missing_metadata": "Keep null; do not interpret as zero or verified",
+    "acceptance": "Confirm compatible benchmark settings and per-product source issues before M1 acceptance",
+    "seeding": "Insert missing SKU; skip existing by default; never reset live stock/orders automatically"
+  },
+  "methodology_sources": [
+    {
+      "title": "Geekbench 6.3 CPU compatibility",
+      "url": "https://www.geekbench.com/blog/2024/04/geekbench-63/"
+    },
+    {
+      "title": "Time Spy score components",
+      "url": "https://ul-benchmarks.freshdesk.com/support/solutions/articles/44002136143-how-is-the-3dmark-time-spy-score-calculated-"
+    },
+    {
+      "title": "Time Spy version history",
+      "url": "https://support.benchmarks.ul.com/support/solutions/articles/44002136153-time-spy-version-history"
+    }
+  ],
+  "sources": [
+    {
+      "id": "REV001",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook 14 OLED UX3405 review (UX3405MA, Intel Meteor Lake)",
+      "url": "https://www.ultrabookreview.com/66513-asus-zenbook-14-ux3405-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV002",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook S16 review (UM5606WA, Ryzen AI 9 HX 370)",
+      "url": "https://www.ultrabookreview.com/68996-asus-zenbook-s16-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV003",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook S14 OLED review (UX5406SA, Intel Lunar Lake)",
+      "url": "https://www.ultrabookreview.com/69717-asus-zenbook-s14-oled-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "MFR001",
+      "kind": "manufacturer_specification",
+      "title": "ASUS Zenbook S14 UX5406SA technical specifications",
+      "url": "https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-s-14-ux5406/techspec/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Weight: UX5406SA column",
+      "retrieval_scope": "Manufacturer specification page"
+    },
+    {
+      "id": "REV004",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook 14 OLED UM3406HA review (AMD Ryzen 7 model)",
+      "url": "https://www.ultrabookreview.com/68296-asus-zenbook-14-oled-um3406ha/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV005",
+      "kind": "first_hand_review",
+      "title": "Asus Vivobook S14 OLED M5406UA review (AMD Ryzen model)",
+      "url": "https://www.ultrabookreview.com/68960-asus-vivobok-s14-review-amd/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV006",
+      "kind": "first_hand_review",
+      "title": "Asus ExpertBook P5 review (P5405CSA, Intel Lunar Lake)",
+      "url": "https://www.ultrabookreview.com/69789-asus-expertbook-p5-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV007",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook Duo review (Intel Core Ultra 9 285H)",
+      "url": "https://www.ultrabookreview.com/70717-asus-zenbook-duo-review-2025/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV008",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook 14 UM3406KA review (AMD Ryzen AI 7 350)",
+      "url": "https://www.ultrabookreview.com/71706-asus-zenbook-14-2025-amd-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV009",
+      "kind": "first_hand_review",
+      "title": "Asus Zenbook 14 UX3405CA longer-term review (Intel Core Ultra 200H)",
+      "url": "https://www.ultrabookreview.com/71699-asus-zenbook-14-2025-intel-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV010",
+      "kind": "first_hand_review",
+      "title": "Asus Vivobook S14 review (M5406KA model, AMD Krackan Ryzen AI 7 350)",
+      "url": "https://www.ultrabookreview.com/72474-asus-vivobook-s14-krackan-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV011",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Zephyrus G14 review (GA403 AMD gaming laptop, OLED)",
+      "url": "https://www.ultrabookreview.com/67798-asus-rog-zephyrus-g14-ga403-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV012",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Zephyrus G16 GU605MY review (Core Ultra 9 185H, RTX 4090)",
+      "url": "https://www.ultrabookreview.com/67347-asus-rog-zephyrus-g16-gu605my-review-core-ultra-9-185h-rtx-4090/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV013",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Strix G16 review (G615LW series, RTX 5080)",
+      "url": "https://www.ultrabookreview.com/72307-asus-rog-strix-g16-g615lw-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV014",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Strix Scar 18 review (RTX 4090, mini LED display)",
+      "url": "https://www.ultrabookreview.com/67322-asus-rog-scar-18-4090-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV015",
+      "kind": "first_hand_review",
+      "title": "Asus ProArt P16 review (H7606WI model, AMD Ryzen AI 9 HX 370, RTX 4070)",
+      "url": "https://www.ultrabookreview.com/69005-asus-proart-p16-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV016",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Strix Scar 16 review (G635LW model - RTX 5080, Ultra 9 275HX)",
+      "url": "https://www.ultrabookreview.com/71050-asus-rog-scar-16-g635-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV017",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Zephyrus G16 review (GU605CR- Ultra 9 285H, RTX 5070Ti)",
+      "url": "https://www.ultrabookreview.com/71954-asus-rog-zephyrus-g16-cr-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV018",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Zephyrus G14 review (Ryzen AI 9 HX 370, RTX 5070Ti)",
+      "url": "https://www.ultrabookreview.com/71435-asus-rog-zephyrus-g14-2025-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV019",
+      "kind": "first_hand_review",
+      "title": "Asus ROG Zephyrus G16 GA605WI review (AMD Ryzen AI 9 370, RTX 4070)",
+      "url": "https://www.ultrabookreview.com/69415-asus-rog-zephyrus-g16-amd-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV020",
+      "kind": "first_hand_review",
+      "title": "Asus ProArt PX13 longer-term review (Ryzen AI, RTX)",
+      "url": "https://www.ultrabookreview.com/72323-asus-proart-px13-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV021",
+      "kind": "first_hand_review",
+      "title": "Lenovo Yoga Slim 7i Aura Edition review (Intel Lunar Lake, OLED)",
+      "url": "https://www.ultrabookreview.com/70087-lenovo-yoga-slim-7i-aura-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV022",
+      "kind": "first_hand_review",
+      "title": "Acer Swift Go 14 review (SFG14-53 model, AMD Ryzen 7 8845HS)",
+      "url": "https://www.ultrabookreview.com/68761-acer-swift-go-14-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV023",
+      "kind": "first_hand_review",
+      "title": "Lenovo Yoga Pro 7 review (gen 9, 14-inch AMD Ryzen AI 14ASP9 model)",
+      "url": "https://www.ultrabookreview.com/69904-lenovo-yoga-pro7-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV024",
+      "kind": "first_hand_review",
+      "title": "Lenovo IdeaPad Slim 5 15 review (15IRU9 model, Core 7 150U, IPS)",
+      "url": "https://www.ultrabookreview.com/68545-lenovo-ideapad-slim-5-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV025",
+      "kind": "first_hand_review",
+      "title": "Lenovo ThinkPad X1 Carbon review (2025 gen13 Aura Edition, Ultra 7 258V)",
+      "url": "https://www.ultrabookreview.com/72439-lenovo-thinkpad-x1carbon-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV026",
+      "kind": "first_hand_review",
+      "title": "Razer Blade 16 longer term review, 3 months later",
+      "url": "https://www.ultrabookreview.com/72095-razer-blade-16-2-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV027",
+      "kind": "first_hand_review",
+      "title": "Acer Predator Helios Neo 18 review (PHN18-71 model, RTX 4070)",
+      "url": "https://www.ultrabookreview.com/67995-acer-predator-helios-neo-18-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV028",
+      "kind": "first_hand_review",
+      "title": "Acer Predator Helios 16 AI review (PH16-73) – Acer’s most powerful gaming notebook",
+      "url": "https://www.ultrabookreview.com/73119-acer-predator-helios-16-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV029",
+      "kind": "first_hand_review",
+      "title": "Lenovo Legion Pro 7i review (gen 10 – Ultra 9 HX, RTX 5080)",
+      "url": "https://www.ultrabookreview.com/71446-lenovo-legion-pro-7i-gen10-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    },
+    {
+      "id": "REV030",
+      "kind": "first_hand_review",
+      "title": "Lenovo Legion 9i review (18IAX10 model, 18 inch, RTX 5090)",
+      "url": "https://www.ultrabookreview.com/73240-lenovo-legion-9i-gen10-review/",
+      "accessed_at": "2026-11-03",
+      "evidence_locator": "Reviewed specifications; tested hardware; main Performance/Turbo benchmark list",
+      "retrieval_scope": "Primary review text or search-indexed excerpts; no archived full article"
+    }
+  ],
+  "products": [
+    {
+      "sku": "M1L001",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook 14 OLED UX3405MA",
+      "hardware": {
+        "cpu": "Intel Core Ultra 7 155H",
+        "gpu": "Intel Arc (integrated)",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.28,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 19900000,
+        "stock_quantity": 8,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 12367,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV001"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 3355,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV001"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV001",
+        "weight_source_id": "REV001",
+        "notes": "BIOS 307, Intel drivers from ASUS in August 2024; native display 2.8K. Earlier BIOS scores excluded. Shared CPU/iGPU sustained package about 28W, not discrete GPU TGP. Specs section: tested 32GB/1TB/1.28kg. Updated main benchmark block: GB6.2.2 multicore12367; TimeSpy graphics3355. Desktop screen resolution is not proof of benchmark render resolution."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook 14 OLED UX3405MA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L002",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook S16 OLED UM5606WA",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "gpu": "AMD Radeon 890M",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "weight_kg": 1.5,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 27900000,
+        "stock_quantity": 5,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 13389,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV002"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 3405,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV002"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV002",
+        "weight_source_id": "REV002",
+        "notes": "Updated BIOS316, February2025 main benchmark set; about28W sustained package, display2880x1800. Do not mix with Whisper results or initial firmware observations. Reviewed specs list32GB/2TB/1.5kg; main benchmark block GB6.2.2 multicore13389 and TimeSpy graphics3405."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook S16 OLED UM5606WA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L003",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook S14 OLED UX5406SA",
+      "hardware": {
+        "cpu": "Intel Core Ultra 7 258V",
+        "gpu": "Intel Arc 140V",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.2,
+        "weight_basis": "manufacturer_nominal",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 28900000,
+        "stock_quantity": 4,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.3.2",
+          "score": 10887,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV003"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 4155,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV003"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV003",
+        "weight_source_id": "MFR001",
+        "notes": "BIOS307 and Intel32.0.101.6972, July2025; Performance24W package; screen2.8K. Review lists inconsistent1.18kg/2.65lb; use ASUS nominal1.20kg, not a claimed measured sample weight. Specs32GB/1TB; main benchmark GB6.3.2 multicore10887, TimeSpy graphics4155. ASUS UX5406SA techspec checked2026-11-03 for nominal weight."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "weight_uses_manufacturer_nominal"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook S14 OLED UX5406SA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L004",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook 14 OLED UM3406HA",
+      "hardware": {
+        "cpu": "AMD Ryzen 7 8840HS",
+        "gpu": "AMD Radeon 780M",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "weight_kg": 1.2,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 15900000,
+        "stock_quantity": 10,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 11485,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV004"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 2828,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV004"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV004",
+        "weight_source_id": "REV004",
+        "notes": "Retail non-touch review configuration; Performance about28W sustained package, native2.8K desktop. Power profile distinct from Standard and Whisper. Reviewed configuration16GB/1TB; non-touch1.2kg. Main benchmark block6.2.2 multicore11485 and TimeSpy graphics2828."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook 14 OLED UM3406HA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L005",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Vivobook S14 OLED M5406UA",
+      "hardware": {
+        "cpu": "AMD Ryzen 9 8945HS",
+        "gpu": "AMD Radeon 780M",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "weight_kg": 1.26,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 14900000,
+        "stock_quantity": 12,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 12200,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV005"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 2864,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV005"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV005",
+        "weight_source_id": "REV005",
+        "notes": "Retail sample, BIOS306 and MyAsus4.0.16.0, July2024. Performance45W package, native2.8K. Article conflicts on SSD manufacturer but agrees1TB; only capacity retained. Specs16GB/1TB/1.26kg. Performance benchmark6.2.2 multicore12200 and TimeSpy graphics2864; Full Speed results excluded."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_ssd_manufacturer_conflict_capacity_consistent"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Vivobook S14 OLED M5406UA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L006",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ExpertBook P5 P5405CSA",
+      "hardware": {
+        "cpu": "Intel Core Ultra 7 258V",
+        "gpu": "Intel Arc 140V",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "weight_kg": 1.28,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 144
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 24900000,
+        "stock_quantity": 6,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 10879,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV006"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 4158,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV006"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV006",
+        "weight_source_id": "REV006",
+        "notes": "Retail sample, BIOS308, MyAsus4.0.24.0, Intel32.0.101.5736, October2024. Performance25-30W package. Storage total2TB across two drives. Specs and tested-config section identifyP5405CSA/32GB/2TB/1.28kg; introductory P5404 mention is inconsistent. Main benchmarks multicore10879 and graphics4158."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_model_typo"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ExpertBook P5 P5405CSA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L007",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook Duo OLED UX8406CA",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 285H",
+        "gpu": "Intel Arc 140T",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.65,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 32900000,
+        "stock_quantity": 3,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 15135,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV007"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 4191,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV007"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV007",
+        "weight_source_id": "REV007",
+        "notes": "BIOS302, MyAsus4.0.31.0, Intel32.0.101.6104, February2025. Performance35W sustained package. Two14-inch displays; weight includes keyboard folio, excludes charger. Tested-config section32GB/1TB; tested screens2880x1800/120Hz. Main block multicore15135 and TimeSpy graphics4191."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook Duo OLED UX8406CA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L008",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook 14 OLED UM3406KA",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 7 350",
+        "gpu": "AMD Radeon 860M",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.2,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "1920x1200",
+          "refresh_hz": 60
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 17900000,
+        "stock_quantity": 9,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 13474,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV008"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 2577,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV008"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV008",
+        "weight_source_id": "REV008",
+        "notes": "BIOS304, AMD Adrenalin25.8.1/driver32.0.21025.1024, August2025; Performance28W, desktop1920x1200. Review title/specs code UM3406KA; isolated body UM3405KA mention treated as source inconsistency. Reviewed specs32GB/1TB/1.2kg and1920x1200/60Hz. Main block GB6.2.2 multicore13474 and TimeSpy graphics2577."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_model_typo"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook 14 OLED UM3406KA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L009",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Zenbook 14 OLED UX3405CA",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 285H",
+        "gpu": "Intel Arc 140T",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.2,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 22900000,
+        "stock_quantity": 7,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 15433,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV009"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 4036,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV009"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV009",
+        "weight_source_id": "REV009",
+        "notes": "Retail unit; BIOS307, MyAsus4.0.42.0, Intel32.0.101.6989, August2025. Performance28-30W shared package. Tested non-touch2.8K panel, not the heavier touch variant. Tested32GB/1TB. Benchmark block multicore15433 and TimeSpy Graphics4036. Retrieved via indexed primary-page excerpts; direct page fetch returned403."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Zenbook 14 OLED UX3405CA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L010",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "Vivobook S14 OLED M5406KA",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 7 350",
+        "gpu": "AMD Radeon 860M",
+        "ram_gb": 24,
+        "ssd_gb": 512,
+        "weight_kg": 1.29,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "1920x1200",
+          "refresh_hz": 60
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 16900000,
+        "stock_quantity": 10,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 13491,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV010"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 2873,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV010"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV010",
+        "weight_source_id": "REV010",
+        "notes": "BIOS307, MyAsus4.0.42.0, AMD32.0.13062.2002, August2025. Performance35W package. Use512GB from tested-config and price sections despite1TB specs table; tested panel1920x1200/60 despite benchmark intro2.8K typo. RAM24GB; weight1.29kg. Main benchmark6.2.2 multicore13491 and TimeSpy Graphics2873. Indexed primary-page excerpts; direct fetch403. Source conflicts retained, not silently presented as fully resolved."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "confirm_tested_ssd_capacity",
+          "source_display_text_conflict"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS Vivobook S14 OLED M5406KA",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L011",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G14 GA403UI (2024)",
+      "hardware": {
+        "cpu": "AMD Ryzen 9 8945HS",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU 8GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.5,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 24900000,
+        "stock_quantity": 8,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 13115,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV011"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 11710,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV011"
+        },
+        "test_profile": "Turbo (factory preset)",
+        "gpu_tgp_w_if_reported": 90
+      },
+      "provenance": {
+        "review_source_id": "REV011",
+        "weight_source_id": "REV011",
+        "notes": "Turbo; Standard GPU / Advanced Optimus; native 2.8K display; default Nvidia Studio driver. BIOS 303; Armoury Crate 5.8.9.0. Factory preset, not the separately reported Manual overclock. Hardware section identifies GA403UI, Ryzen 9 8945HS, RTX 4070, 32GB and 1TB. Benchmark list reports CPU 13115 and Time Spy Graphics 11710; total Time Spy 11638 is not used. Review table lists 1.5kg excluding charger."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Zephyrus G14 GA403UI (2024)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L012",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G16 GU605MY (2024)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 185H",
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU 16GB",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "weight_kg": 1.95,
+        "weight_basis": "source_minimum_not_measured",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 52900000,
+        "stock_quantity": 5,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 14460,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV012"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 17134,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV012"
+        },
+        "test_profile": "Turbo (factory preset; stock CPU voltage)",
+        "gpu_tgp_w_if_reported": 115
+      },
+      "provenance": {
+        "review_source_id": "REV012",
+        "weight_source_id": "REV012",
+        "notes": "Turbo; Standard GPU / Advanced Optimus; native QHD+; stock CPU voltage. BIOS 313; Armoury Crate 5.7.9.0; Nvidia Studio 551.52. Source weight is stated as starting at 1.95kg, excluding charger. Test-unit paragraph states 32GB and 2TB; pricing paragraph describes a different 1TB retail SKU, which is not used. Same Turbo benchmark list: Geekbench multi 14460; Time Spy Graphics 17134 (total 16217)."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "confirm_tested_weight"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Zephyrus G16 GU605MY (2024)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L013",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Strix G16 G615LW (2025)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 275HX",
+        "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU 16GB",
+        "ram_gb": 64,
+        "ssd_gb": 2000,
+        "weight_kg": 2.81,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 69900000,
+        "stock_quantity": 4,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 19649,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV013"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 21898,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV013"
+        },
+        "test_profile": "Turbo (factory preset)",
+        "gpu_tgp_w_if_reported": 175
+      },
+      "provenance": {
+        "review_source_id": "REV013",
+        "weight_source_id": "REV013",
+        "notes": "Turbo; Standard GPU / Advanced Optimus; native 2560x1600. Retail review unit; BIOS 325, Armoury Crate 6.2.11.0, GeForce 580.97. Separately reported Manual GPU overclock is not used. Reviewed-specification table and hardware paragraph agree on 64GB RAM and 2TB SSD. Turbo list gives Geekbench multi 19649 and Time Spy Graphics 21898 (total 20971). Laptop weight 2.81kg excludes separate 1kg charger."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Strix G16 G615LW (2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L014",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Strix Scar 18 G834JYR (2024)",
+      "hardware": {
+        "cpu": "Intel Core i9-14900HX",
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU 16GB",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "weight_kg": 3.085,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 18,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 62900000,
+        "stock_quantity": 10,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 17049,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV014"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 21291,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV014"
+        },
+        "test_profile": "Turbo (factory preset; stock CPU voltage)",
+        "gpu_tgp_w_if_reported": 175
+      },
+      "provenance": {
+        "review_source_id": "REV014",
+        "weight_source_id": "REV014",
+        "notes": "Turbo; Standard GPU / Advanced Optimus; native QHD+; CPU explicitly at stock voltage. Separately reported undervolted and Manual results are excluded. Storage is two 1TB SSDs in RAID 0. Reviewed-specification table gives G834JYR, 32GB, two 1TB drives and 3.085kg without chargers. Stock Turbo benchmark section gives Geekbench multi 17049 and Time Spy Graphics 21291 (total 20697)."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Strix Scar 18 G834JYR (2024)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L015",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ProArt P16 H7606WI (2024)",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU 8GB",
+        "ram_gb": 64,
+        "ssd_gb": 2000,
+        "weight_kg": 1.85,
+        "weight_basis": "source_minimum_not_measured",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "3840x2400",
+          "refresh_hz": 60
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 39900000,
+        "stock_quantity": 12,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 14652,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV015"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 11697,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV015"
+        },
+        "test_profile": "Performance (factory preset)",
+        "gpu_tgp_w_if_reported": 100
+      },
+      "provenance": {
+        "review_source_id": "REV015",
+        "weight_source_id": "REV015",
+        "notes": "Performance; Standard GPU / MS Hybrid regular Optimus; native 4K+; BIOS 307, MyAsus 4.0.16.0, Nvidia Studio 556.05. Launch software. Weight stated as starting at 1.85kg, excluding charger. Spec table and test-unit paragraph confirm 64GB/2TB, distinct from the 32GB retail pricing example. Title/table identify H7606WI; one paragraph misprints M7606WI. Performance list gives Geekbench multi 14652 and Time Spy Graphics 11697."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "confirm_tested_weight",
+          "source_model_typo"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ProArt P16 H7606WI (2024)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L016",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Strix Scar 16 G635LW (2025)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 275HX",
+        "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU 16GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 2.81,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 65900000,
+        "stock_quantity": 6,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 19650,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV016"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 21456,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV016"
+        },
+        "test_profile": "Turbo (factory preset)",
+        "gpu_tgp_w_if_reported": 175
+      },
+      "provenance": {
+        "review_source_id": "REV016",
+        "weight_source_id": "REV016",
+        "notes": "Turbo; Standard GPU / Advanced Optimus; native 2560x1600. Review initially tested early-April 2025 software, with a stated May retest (BIOS 315, GeForce 576.28). Manual overclock scores excluded. Reviewed-specification table and hardware section agree on G635LW, 32GB/1TB. Turbo list gives Geekbench multi 19650 and Time Spy Graphics 21456 (total 20528); 2.81kg is separate from chargers."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Strix Scar 16 G635LW (2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L017",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G16 GU605CR (2025)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 285H",
+        "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU 12GB",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "weight_kg": 2.1,
+        "weight_basis": "source_minimum_not_measured",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 44900000,
+        "stock_quantity": 3,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 16753,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV017"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 13968,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV017"
+        },
+        "test_profile": "Turbo (factory preset)",
+        "gpu_tgp_w_if_reported": 115
+      },
+      "provenance": {
+        "review_source_id": "REV017",
+        "weight_source_id": "REV017",
+        "notes": "Turbo; Standard GPU / Advanced Optimus; native 2560x1600; Nvidia Studio drivers. BIOS 306, June 2025 software. Most tests used a raised laptop. Weight is approximate/starting 2.1kg without charger. Two hardware paragraphs identify the test SSD as 2TB Micron 2450, despite the overview table saying 1TB; dataset follows test-unit text. Same Turbo list reports Geekbench multi 16753 and Time Spy Graphics 13968 (total 13808)."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "confirm_tested_ssd_capacity",
+          "confirm_tested_weight"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Zephyrus G16 GU605CR (2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L018",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G14 GA403WR (2025)",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU 12GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.57,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 42900000,
+        "stock_quantity": 9,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 15765,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV018"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 14866,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV018"
+        },
+        "test_profile": "Turbo (factory preset)",
+        "gpu_tgp_w_if_reported": 100
+      },
+      "provenance": {
+        "review_source_id": "REV018",
+        "weight_source_id": "REV018",
+        "notes": "BIOS304, ArmouryCrate6.1.14, Studio576.02, May2025. Turbo, Standard GPU/Advanced Optimus, laptop on stand. Profile table gives100W Turbo;110W is Manual maximum. Manual results excluded. Test paragraph32GB/1TB; table1.57kg. Turbo block GB6.2.2 multi15765 and TimeSpy Graphics14866. Source reports thermal throttling flat on desk; preserve stand condition."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Zephyrus G14 GA403WR (2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L019",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G16 GA605WI (2024)",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU 8GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.8,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 29900000,
+        "stock_quantity": 7,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 15238,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV019"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 11891,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV019"
+        },
+        "test_profile": "Turbo (factory preset)",
+        "gpu_tgp_w_if_reported": 105
+      },
+      "provenance": {
+        "review_source_id": "REV019",
+        "weight_source_id": "REV019",
+        "notes": "BIOS306, MyAsus4.0.20.0, AMD24.10.18.08, Nvidia Studio560.81, August2024. Turbo, Standard GPU/Advanced Optimus. Use1TB explicitly stated for test unit despite2TB overview; title/table GA605WI conflicts with GU605WI body typo. Test32GB/1TB; laptop1.8kg. Same Turbo block GB6.2.2 multi15238 and TimeSpy Graphics11891. SSD capacity remains source conflict to review before acceptance."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "confirm_tested_ssd_capacity",
+          "source_model_typo"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ROG Zephyrus G16 GA605WI (2024)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L020",
+      "record_version": 1,
+      "brand": "ASUS",
+      "model": "ProArt PX13 HN7306WI",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU 8GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.38,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 13.3,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 60
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 35900000,
+        "stock_quantity": 10,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 15294,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV020"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 10449,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV020"
+        },
+        "test_profile": "Performance (factory preset)",
+        "gpu_tgp_w_if_reported": 75
+      },
+      "provenance": {
+        "review_source_id": "REV020",
+        "weight_source_id": "REV020",
+        "notes": "BIOS316, MyAsus4.0.45.0, AMD25.8.1, NvidiaStudio580.97, August2025. Performance, MS Hybrid/Optimus, raised on stand; main charger. Profile75W GPU, not95W Custom. Test unit32GB/1TB; specs1.38kg and13.3inch60Hz. Same Performance list multi15294 and Graphics10449. Manual overclock/PD figures excluded."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của ASUS ProArt PX13 HN7306WI",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L021",
+      "record_version": 1,
+      "brand": "Lenovo",
+      "model": "Yoga Slim 7i Aura Edition 15ILL9 (Gen 9)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 7 258V",
+        "gpu": "Intel Arc 140V (integrated)",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.55,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 15.3,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 23900000,
+        "stock_quantity": 8,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 11117,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV021"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 4000,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV021"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV021",
+        "weight_source_id": "REV021",
+        "notes": "Retail unit; December 2024 software, BIOS NYCN59WW, Intel driver 32.0.101.6314. Both scores from Performance suite; screen at 2.8K (not asserted Time Spy render resolution). Sustained platform power 25–30 W; separate iGPU TGP unreported. Specs/test sections identify 258V, Arc 140V, 32 GB and 1 TB; benchmark list reports Geekbench 6.2.2 multicore 11117 and Time Spy Graphics 4000. Display is IPS despite OLED in source title."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_title_display_typo"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Lenovo Yoga Slim 7i Aura Edition 15ILL9 (Gen 9)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L022",
+      "record_version": 1,
+      "brand": "Acer",
+      "model": "Swift Go 14 OLED SFG14-63",
+      "hardware": {
+        "cpu": "AMD Ryzen 7 8845HS",
+        "gpu": "AMD Radeon 780M (integrated)",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "weight_kg": 1.32,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 90
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 13900000,
+        "stock_quantity": 5,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 11988,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV022"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 2702,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV022"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV022",
+        "weight_source_id": "REV022",
+        "notes": "Purchased retail unit; June 2024 software. Performance suite; screen at 2.8K (not asserted Time Spy render resolution), sustained platform power 45 W. Title says SFG14-53; specifications and tested-config section identify SFG14-63. Tested hardware is 8845HS, Radeon 780M, 16 GB and 1 TB. Performance benchmark list reports multicore 11988 and Time Spy Graphics 2702. RAM speed conflicts within source; capacity is consistent."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_model_code_conflict"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Acer Swift Go 14 OLED SFG14-63",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L023",
+      "record_version": 1,
+      "brand": "Lenovo",
+      "model": "Yoga Pro 7 14ASP9 (Gen 9)",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 365",
+        "gpu": "AMD Radeon 880M (integrated)",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.55,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14.5,
+          "resolution_px": "2880x1800",
+          "refresh_hz": 120
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 21900000,
+        "stock_quantity": 4,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 14308,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV023"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 3461,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV023"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV023",
+        "weight_source_id": "REV023",
+        "notes": "Retail review unit; November 2024 software, BIOS PSCN17WW, AMD driver 24.10.22.05. Both scores from Performance suite, 50–60 W platform power. Screen at 2.8K; not asserted Time Spy render resolution. Specs table and test section match Ryzen AI 9 365, Radeon 880M, 32 GB and 1 TB. Benchmark list reports multicore 14308 and Time Spy Graphics 3461; charger excluded from 1.55 kg."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Lenovo Yoga Pro 7 14ASP9 (Gen 9)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L024",
+      "record_version": 1,
+      "brand": "Lenovo",
+      "model": "IdeaPad Slim 5 15IRU9 (Gen 9)",
+      "hardware": {
+        "cpu": "Intel Core 7 150U",
+        "gpu": "Intel Iris Xe (integrated)",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "weight_kg": 1.8,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 15.3,
+          "resolution_px": "1920x1200",
+          "refresh_hz": 60
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 11900000,
+        "stock_quantity": 10,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 9747,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV024"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 1565,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV024"
+        },
+        "test_profile": "Best Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV024",
+        "weight_source_id": "REV024",
+        "notes": "Purchased retail unit; mid-May 2024 software. Both scores from Best Performance suite with screen at FHD+; this screen setting is not a claim about Time Spy render resolution. Specs and test section match Core 7 150U, Iris Xe, 16 GB and 1 TB. Listed Geekbench 6.2.2 multicore 9747 and Time Spy Graphics 1565. Weight taken from reviewed specifications; excludes charger."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Lenovo IdeaPad Slim 5 15IRU9 (Gen 9)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L025",
+      "record_version": 1,
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 Carbon Aura Edition (Gen 13, 2025)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 7 258V",
+        "gpu": "Intel Arc 140V (integrated)",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 1.15,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 14,
+          "resolution_px": "1920x1200",
+          "refresh_hz": 60
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 34900000,
+        "stock_quantity": 12,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 10949,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV025"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 3954,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV025"
+        },
+        "test_profile": "Best Performance",
+        "gpu_tgp_w_if_reported": null
+      },
+      "provenance": {
+        "review_source_id": "REV025",
+        "weight_source_id": "REV025",
+        "notes": "Lenovo review unit; July 2025 software, BIOS 1.14 and Intel driver 32.0.101.6972. Best Performance suite (~20 W sustained platform power). Screen section confirms tested IPS 1920x1200/60 Hz. Exact sales SKU not reported. Tested 32 GB/1 TB configuration. One sentence calls CPU Ultra 9 258V; title, specs and CPU-specific paragraph confirm Ultra 7 258V. Benchmark list gives multicore 10949 and Time Spy Graphics 3954."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_cpu_name_typo"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Lenovo ThinkPad X1 Carbon Aura Edition (Gen 13, 2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L026",
+      "record_version": 1,
+      "brand": "Razer",
+      "model": "Blade 16 (2025, Ryzen AI 9 HX 370 / RTX 5090)",
+      "hardware": {
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU 24 GB",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "weight_kg": 2.1,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 89900000,
+        "stock_quantity": 6,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 15741,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV026"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 22359,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV026"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": 155
+      },
+      "provenance": {
+        "review_source_id": "REV026",
+        "weight_source_id": "REV026",
+        "notes": "Nvidia review unit, late-June 2025 software, BIOS 2.00. Performance profile, Auto fans, Advanced Optimus, GameReady drivers; laptop raised for cooling. Screen at native 2.5K+, not asserted benchmark render resolution. Separate Custom OC results excluded. Review specs and test section identify HX 370, RTX 5090, 32 GB, 2 TB. Same Performance suite gives multicore 15741 and Time Spy Graphics 22359. Exact Razer SKU not stated."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Razer Blade 16 (2025, Ryzen AI 9 HX 370 / RTX 5090)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L027",
+      "record_version": 1,
+      "brand": "Acer",
+      "model": "Predator Helios Neo 18 PHN18-71 (2024)",
+      "hardware": {
+        "cpu": "Intel Core i9-14900HX",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU 8 GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 3.27,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 18,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 24900000,
+        "stock_quantity": 3,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 18003,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV027"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 12942,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV027"
+        },
+        "test_profile": "Turbo",
+        "gpu_tgp_w_if_reported": 140
+      },
+      "provenance": {
+        "review_source_id": "REV027",
+        "weight_source_id": "REV027",
+        "notes": "Borrowed purchased retail laptop. Turbo preset, Optimus, Auto fans; screen at native QHD+, not asserted benchmark render resolution. Reviewer states voltage control locked and no further overclocking tested. Reviewed specs match i9-14900HX, RTX 4070, 32 GB and 1 TB. Same Turbo benchmark suite reports multicore 18003 and Time Spy Graphics 12942. Laptop-only weight 3.27 kg."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Acer Predator Helios Neo 18 PHN18-71 (2024)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L028",
+      "record_version": 1,
+      "brand": "Acer",
+      "model": "Predator Helios 16 AI PH16-73 (2025)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 275HX",
+        "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU 24 GB",
+        "ram_gb": 64,
+        "ssd_gb": 4000,
+        "weight_kg": 2.66,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 79900000,
+        "stock_quantity": 9,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 18792,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV028"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 25339,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV028"
+        },
+        "test_profile": "Turbo (manufacturer preset; includes GPU overclock)",
+        "gpu_tgp_w_if_reported": 165
+      },
+      "provenance": {
+        "review_source_id": "REV028",
+        "weight_source_id": "REV028",
+        "notes": "Purchased unit; September 2025 software, BIOS 1.08, GeForce 580.97. Turbo preset, Auto fans, Advanced Optimus, laptop on stand. Reviewer suspected CPU cooling issue and measured thermal throttling; results preserved as tested. Preset includes factory GPU overclock. Tested 275HX/RTX 5090/64 GB/4 TB. Same Turbo suite gives multicore 18792 and Time Spy Graphics 25339. Specifications and test section identify 24 GB VRAM; one generic GPU-options sentence incorrectly says 16 GB."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_vram_text_conflict",
+          "review_unit_thermal_limitation"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Acer Predator Helios 16 AI PH16-73 (2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L029",
+      "record_version": 1,
+      "brand": "Lenovo",
+      "model": "Legion Pro 7i 16IAX10H (Gen 10, 2025)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 275HX",
+        "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU 16 GB",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "weight_kg": 2.65,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 16,
+          "resolution_px": "2560x1600",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 59900000,
+        "stock_quantity": 7,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 18951,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV029"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 22742,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV029"
+        },
+        "test_profile": "Performance",
+        "gpu_tgp_w_if_reported": 175
+      },
+      "provenance": {
+        "review_source_id": "REV029",
+        "weight_source_id": "REV029",
+        "notes": "Retail Lenovo review unit; early-May 2025 software. Performance suite, Hybrid GPU, laptop on stand. Screen set to 2560x1600; not asserted Time Spy render resolution. Separate manual-overclock Custom results excluded. Thermal limits reported flat on desk. Reviewed configuration identifies 275HX, RTX 5080, 32 GB, 1 TB. Performance suite reports multicore 18951 and Time Spy Graphics 22742. Specifications give laptop-only weight 2.65 kg."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Lenovo Legion Pro 7i 16IAX10H (Gen 10, 2025)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    },
+    {
+      "sku": "M1L030",
+      "record_version": 1,
+      "brand": "Lenovo",
+      "model": "Legion 9i 18IAX10 (Gen 10, 2025, 3D display)",
+      "hardware": {
+        "cpu": "Intel Core Ultra 9 275HX",
+        "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU 24 GB",
+        "ram_gb": 192,
+        "ssd_gb": 4000,
+        "weight_kg": 3.74,
+        "weight_basis": "review_reported_excluding_charger",
+        "display": {
+          "diagonal_inches": 18,
+          "resolution_px": "3840x2400",
+          "refresh_hz": 240
+        }
+      },
+      "commercial": {
+        "currency": "VND",
+        "price_vnd": 99900000,
+        "stock_quantity": 10,
+        "is_active": true,
+        "is_deleted": false,
+        "origin": "simulated_demo",
+        "as_of": "2026-11-03"
+      },
+      "benchmarks": {
+        "origin": "published_review_measurement",
+        "cpu": {
+          "name": "Geekbench 6",
+          "metric": "multi_core",
+          "version": "6.2.2",
+          "score": 18667,
+          "compatibility_group": "geekbench_6_1_to_6_3_without_SME",
+          "source_id": "REV030"
+        },
+        "gpu": {
+          "name": "3DMark Time Spy",
+          "metric": "graphics",
+          "version": null,
+          "application_build": null,
+          "score": 26172,
+          "reported_label": "3DMark 13 - Time Spy",
+          "render_resolution_px": null,
+          "settings_verification": "not_independently_verified",
+          "source_id": "REV030"
+        },
+        "test_profile": "Performance (default LegionSpace GPU overclock)",
+        "gpu_tgp_w_if_reported": 175
+      },
+      "provenance": {
+        "review_source_id": "REV030",
+        "weight_source_id": "REV030",
+        "notes": "Retail Lenovo review unit; September 2025 software, BIOS RZCN32WW, GeForce 581.42. Performance, Hybrid GPU, stand. Review describes default LegionSpace GPU overclock in Performance. RAM tested at 4000 MT/s. Screen section and native-screen test setting confirm 3840x2400/240 Hz despite 2560x1600 typo in specs table. Tested 275HX/RTX 5090/192 GB/4 TB, 3D-panel variant. Same Performance suite reports multicore 18667 and Time Spy Graphics 26172. 3.74 kg excludes charger; no scores transferred to smaller-memory variants."
+      },
+      "quality": {
+        "six_numeric_criteria_present": true,
+        "use_stage": "development_with_disclosed_limits",
+        "m1_data_acceptance": "pending",
+        "issues": [
+          "gpu_benchmark_version_not_reported",
+          "gpu_render_settings_not_independently_verified",
+          "source_display_table_conflict",
+          "default_factory_gpu_overclock"
+        ]
+      },
+      "media": [
+        {
+          "path": "assets/laptop-placeholder.png",
+          "kind": "generic_placeholder",
+          "alt_vi": "Ảnh minh họa dùng chung, chưa phải ảnh của Lenovo Legion 9i 18IAX10 (Gen 10, 2025, 3D display)",
+          "creator": "Project-generated vector drawing",
+          "usage": "Created for this project; no third-party product photo"
+        }
+      ]
+    }
+  ]
+}
